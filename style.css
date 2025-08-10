@@ -1,0 +1,36 @@
+body {
+    background-color: black;
+    color: #00FF00;
+    font-family: 'Courier New', Courier, monospace;
+    margin: 0;
+    padding: 20px;
+}
+
+.terminal {
+    max-width: 800px;
+    margin: auto;
+}
+
+.ascii-art {
+    color: #00FF00;
+    font-size: 14px;
+}
+
+.content {
+    margin-top: 20px;
+}
+
+.cursor {
+    animation: blink 1s step-start infinite;
+}
+
+@keyframes blink {
+    50% { opacity: 0; }
+}
+
+.code-snippet {
+    background-color: #111;
+    padding: 10px;
+    border: 1px solid #00FF00;
+    margin-top: 20px;
+}

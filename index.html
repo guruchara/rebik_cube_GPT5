@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rubik's Cube UI</title>
+    <style>
+        body {
+            margin: 0;
+            background: black;
+            overflow: hidden;
+            font-family: Segoe UI, sans-serif;
+        }
+        #ui {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            background: rgba(20, 20, 20, 0.92);
+            padding: 12px;
+            border-radius: 10px;
+            border: 1px solid rgba(255,255,255,0.1);
+            max-width: 240px;
+            font-size: 14px;
+            color: white;
+        }
+        button {
+            padding: 6px 10px;
+            background: #333;
+            border: none;
+            color: white;
+            border-radius: 4px;
+            margin: 2px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #555;
+        }
+    </style>
+</head>
+<body>
+    <div id="ui">
+        <h2>Rubik's Cube</h2>
+        <div>
+            Cube size: <input type="number" id="cubeSize" value="3" min="2" max="6">
+        </div>
+        <button id="buildBtn">Build</button>
+        <button id="scrambleBtn">Scramble</button>
+        <button id="solveBtn">Solve</button>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
